@@ -1,2 +1,2 @@
 # New-Test
-A repository for PowerQuery M-code connected to VS Code
+A repository for testing GitHub repos connected to VS Code
